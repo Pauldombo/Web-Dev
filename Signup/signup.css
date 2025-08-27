@@ -1,0 +1,38 @@
+.container {
+  position: relative;
+  width: 330px;
+  height: 400px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 120px 34px 64px;
+  border: 1px solid;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  margin-top: 100px;
+  margin-bottom: 200px;
+  align-items: center;
+}
+
+body {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(209, 209, 209);
+}
+
+input {
+  height: 35px;
+  width: 300px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+}
+
+button {
+  height: 35px;
+  width: 100px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}

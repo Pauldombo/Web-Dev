@@ -1,0 +1,36 @@
+body {
+  background-color: #2c4264;
+  text-align: center;
+}
+
+#title {
+  font-family: "Arvo", cursive;
+  font-size: 5rem;
+  color: #fff;
+  text-shadow: 3px 0 #da0463;
+}
+
+.set {
+}
+
+.drum {
+  font-size: 5rem;
+  line-height: 2;
+  font-weight: 900;
+  border: 10px solid #404b69;
+  border-radius: 10px;
+  color: #da0463;
+  width: 150px;
+  height: 150px;
+  outline: none;
+  display: inline-block;
+  text-align: center;
+  background-color: white;
+  margin: 10% auto;
+  font-family: "Arvo", cursive;
+}
+
+footer {
+  color: #fff;
+  font-family: sans-serif;
+}
